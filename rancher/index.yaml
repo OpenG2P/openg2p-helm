@@ -34750,6 +34750,40 @@ entries:
   - annotations:
       catalog.cattle.io/display-name: OpenG2P IAM Service
       openg2p.org/add-to-rancher: ""
+      org.opencontainers.image.revision: 6414c2992b3f83c54d353e1a25a3ec7eb4430338
+      org.opencontainers.image.source: https://github.com/OpenG2P/iam
+    apiVersion: v2
+    appVersion: 0.0.0-develop.180
+    created: "2026-12-10T10:33:25.107070913Z"
+    dependencies:
+    - name: common
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 2.30.0
+    - condition: postgres-init.enabled
+      name: postgres-init
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 1.2.0
+    - condition: keycloak-init.enabled
+      name: keycloak-init
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 0.0.0-develop.62
+    description: A Helm chart for OpenG2P IAM Service
+    digest: fc49523123023298e41b583cbdb09fb551783499a4f64cb4fd7e567836122012
+    icon: https://openg2p.github.io/openg2p-helm/openg2p-logo.png
+    keywords:
+    - openg2p-iam-service
+    - iam
+    maintainers:
+    - email: info@openg2p.org
+      name: OpenG2P
+    name: openg2p-iam-service
+    type: application
+    urls:
+    - ../openg2p-iam-service-0.0.0-develop.180.tgz
+    version: 0.0.0-develop.180
+  - annotations:
+      catalog.cattle.io/display-name: OpenG2P IAM Service
+      openg2p.org/add-to-rancher: ""
       org.opencontainers.image.revision: 2e3d7d3a3bf3b28184f880ab2f9023ce75b78c79
       org.opencontainers.image.source: https://github.com/OpenG2P/iam
     apiVersion: v2
@@ -53064,4 +53098,4 @@ entries:
     urls:
     - ../registry-connector-0.0.0-develop.9.tgz
     version: 0.0.0-develop.9
-generated: "2026-12-10T10:19:08.00405106Z"
+generated: "2026-12-10T10:33:25.103759529Z"
