@@ -29852,6 +29852,52 @@ entries:
       catalog.cattle.io/display-name: OpenG2P Farmer Registry
       catalog.cattle.io/kube-version: '>=1.23.0-0'
       openg2p.org/add-to-rancher: ""
+      org.opencontainers.image.revision: 334214e6155788a44e5ea2c3861ff2ce3dfd431e
+      org.opencontainers.image.source: https://github.com/OpenG2P/farmer-registry
+    apiVersion: v2
+    appVersion: 0.0.0-develop.462
+    created: "2026-12-10T08:36:55.954541194Z"
+    dependencies:
+    - alias: registry
+      name: openg2p-registry
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 1.3.0-rc.906
+    description: 'OpenG2P Farmer Registry — a thin, branded package over the shared
+      openg2p-registry chart published by the registry platform.  This chart owns
+      NO service templates. It declares openg2p-registry as a pinned dependency and
+      supplies the farmer values overlay (variant identity, hostname, the farmer-built
+      images and seed toggles). Every deployment, service, ingress, keycloak/iam wiring
+      and the db-seed machinery come from the openg2p-registry subchart.  It does
+      own the ANALYTICS content, in templates/, because the reporting views and dashboards
+      are written against the farmer schema:    analytics-jobs.yaml                reporting-views
+      Job   reporting-views-refresh.yaml       CronJob refreshing the materialized
+      views   dashboard-bundle-configmap.yaml    ships fr-dashboards.zip to the platform''s                                      dashboards
+      Job (registry.dashboards)   maps-content-configmap.yaml        maps content
+      for G2P Insights   _maps-content.tpl                  its name helper   _mds-api-env.tpl                   Master
+      Data API env (MDS_*) for the Jobs  Hook weights order these above the sanity
+      tests (25). '
+    digest: 2fb6aca588c0e5846ebd5a5ea0a7cc1b264dc202d2c5a38e4edf734ae4b45b38
+    home: https://openg2p.org
+    icon: https://openg2p.github.io/openg2p-helm/openg2p-logo.png
+    keywords:
+    - openg2p
+    - registry
+    - farmer-registry
+    maintainers:
+    - email: info@openg2p.org
+      name: OpenG2P
+    name: openg2p-farmer-registry
+    sources:
+    - https://github.com/OpenG2P/farmer-registry
+    type: application
+    urls:
+    - ../openg2p-farmer-registry-0.0.0-develop.462.tgz
+    version: 0.0.0-develop.462
+  - annotations:
+      catalog.cattle.io/certified: partner
+      catalog.cattle.io/display-name: OpenG2P Farmer Registry
+      catalog.cattle.io/kube-version: '>=1.23.0-0'
+      openg2p.org/add-to-rancher: ""
       org.opencontainers.image.revision: 1e6c7cd57a3ea5aa3c9ab08fee5d4b6263c2bd09
       org.opencontainers.image.source: https://github.com/OpenG2P/farmer-registry
     apiVersion: v2
@@ -52941,4 +52987,4 @@ entries:
     urls:
     - ../registry-connector-0.0.0-develop.9.tgz
     version: 0.0.0-develop.9
-generated: "2026-12-10T08:36:20.196912119Z"
+generated: "2026-12-10T08:36:55.936825471Z"
