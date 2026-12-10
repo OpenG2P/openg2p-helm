@@ -36170,6 +36170,47 @@ entries:
       catalog.cattle.io/display-name: OpenG2P Livestock Registry
       catalog.cattle.io/kube-version: '>=1.23.0-0'
       openg2p.org/add-to-rancher: ""
+      org.opencontainers.image.revision: 0ff19781b53cfc99d0064f6af587cd7c55b5bd63
+      org.opencontainers.image.source: https://github.com/OpenG2P/live-stock-registry
+    apiVersion: v2
+    appVersion: 0.0.0-develop.20
+    created: "2026-12-10T08:37:54.148296555Z"
+    dependencies:
+    - alias: registry
+      name: openg2p-registry
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 1.3.0-rc.906
+    description: 'OpenG2P Livestock Registry — the livestock department''s registry:
+      the animals and their owners, the veterinarians who serve them, and each animal''s
+      births, vaccinations, treatments, sales and deaths.  A thin package over the
+      shared openg2p-registry chart: a values overlay (variant identity, hostname,
+      the livestock images, the Animal and Vet ID pools, DCI search settings, seed
+      toggles) and its Superset dashboard bundle. Every deployment, service, gateway,
+      keycloak/iam wiring and the db-seed machinery come from the openg2p-registry
+      subchart. '
+    digest: 0a1fcc9ddc41b3fb86f2c5032753df919f503e1565df882b8cb80e11b361f8f1
+    home: https://openg2p.org
+    icon: https://openg2p.github.io/openg2p-helm/openg2p-logo.png
+    keywords:
+    - openg2p
+    - registry
+    - livestock-registry
+    - activity-register
+    maintainers:
+    - email: info@openg2p.org
+      name: OpenG2P
+    name: openg2p-livestock-registry
+    sources:
+    - https://github.com/OpenG2P/live-stock-registry
+    type: application
+    urls:
+    - ../openg2p-livestock-registry-0.0.0-develop.20.tgz
+    version: 0.0.0-develop.20
+  - annotations:
+      catalog.cattle.io/certified: partner
+      catalog.cattle.io/display-name: OpenG2P Livestock Registry
+      catalog.cattle.io/kube-version: '>=1.23.0-0'
+      openg2p.org/add-to-rancher: ""
       org.opencontainers.image.revision: 0ac078ab94b02615cc332cec4a53d204183e04ef
       org.opencontainers.image.source: https://github.com/OpenG2P/live-stock-registry
     apiVersion: v2
@@ -52987,4 +53028,4 @@ entries:
     urls:
     - ../registry-connector-0.0.0-develop.9.tgz
     version: 0.0.0-develop.9
-generated: "2026-12-10T08:36:55.936825471Z"
+generated: "2026-12-10T08:37:54.126520798Z"
