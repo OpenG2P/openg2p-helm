@@ -37217,6 +37217,47 @@ entries:
       org.opencontainers.image.revision: 71f7faa8671bcf4b69af6618daf9171e59b4b2a0
       org.opencontainers.image.source: https://github.com/OpenG2P/live-stock-registry
     apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-13T10:46:02.307357575Z"
+    dependencies:
+    - alias: registry
+      name: openg2p-registry
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 1.3.0
+    description: 'OpenG2P Livestock Registry — the livestock department''s registry:
+      the animals and their owners, the veterinarians who serve them, and each animal''s
+      births, vaccinations, treatments, sales and deaths.  A thin package over the
+      shared openg2p-registry chart: a values overlay (variant identity, hostname,
+      the livestock images, the Animal and Vet ID pools, DCI search settings, seed
+      toggles) and its Superset dashboard bundle. Every deployment, service, gateway,
+      keycloak/iam wiring and the db-seed machinery come from the openg2p-registry
+      subchart. '
+    digest: eaff0f80003df192924a7b514c64d0bc598d01fa7ea62588d5df4c403e6acb05
+    home: https://openg2p.org
+    icon: https://openg2p.github.io/openg2p-helm/openg2p-logo.png
+    keywords:
+    - openg2p
+    - registry
+    - livestock-registry
+    - activity-register
+    maintainers:
+    - email: info@openg2p.org
+      name: OpenG2P
+    name: openg2p-livestock-registry
+    sources:
+    - https://github.com/OpenG2P/live-stock-registry
+    type: application
+    urls:
+    - ../openg2p-livestock-registry-1.0.0.tgz
+    version: 1.0.0
+  - annotations:
+      catalog.cattle.io/certified: partner
+      catalog.cattle.io/display-name: OpenG2P Livestock Registry
+      catalog.cattle.io/kube-version: '>=1.23.0-0'
+      openg2p.org/add-to-rancher: ""
+      org.opencontainers.image.revision: 71f7faa8671bcf4b69af6618daf9171e59b4b2a0
+      org.opencontainers.image.source: https://github.com/OpenG2P/live-stock-registry
+    apiVersion: v2
     appVersion: 0.0.0-develop.23
     created: "2026-12-13T10:36:34.710606625Z"
     dependencies:
@@ -54629,4 +54670,4 @@ entries:
     urls:
     - ../registry-connector-0.0.0-develop.9.tgz
     version: 0.0.0-develop.9
-generated: "2026-12-13T10:44:38.066950946Z"
+generated: "2026-12-13T10:46:02.291806702Z"
