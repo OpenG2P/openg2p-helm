@@ -5267,6 +5267,42 @@ entries:
   - annotations:
       catalog.cattle.io/display-name: OpenG2P Approval Workflow Engine
       openg2p.org/add-to-rancher: ""
+      org.opencontainers.image.revision: 5df39a672175224e809b6ae4cc34b08aaa68125d
+      org.opencontainers.image.source: https://github.com/OpenG2P/awe
+    apiVersion: v2
+    appVersion: 0.0.0-develop.108
+    created: "2026-12-13T00:49:18.028336891Z"
+    dependencies:
+    - name: common
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 2.30.0
+    - condition: postgres-init.enabled
+      name: postgres-init
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 1.2.0
+    - condition: keycloak-init.enabled
+      name: keycloak-init
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 0.0.0-develop.62
+    description: A Helm chart for the OpenG2P Approval Workflow Engine
+    digest: 506641b274d8dc2d93a6bd27072bf32de24437e253177f8f09199c855fa51416
+    icon: https://openg2p.github.io/openg2p-helm/openg2p-logo.png
+    keywords:
+    - openg2p
+    - approval
+    - workflow
+    - awe
+    maintainers:
+    - email: info@openg2p.org
+      name: OpenG2P
+    name: openg2p-awe
+    type: application
+    urls:
+    - ../openg2p-awe-0.0.0-develop.108.tgz
+    version: 0.0.0-develop.108
+  - annotations:
+      catalog.cattle.io/display-name: OpenG2P Approval Workflow Engine
+      openg2p.org/add-to-rancher: ""
       org.opencontainers.image.revision: 67cae0a141def72321f6c6b56f7edf5eac900fd5
       org.opencontainers.image.source: https://github.com/OpenG2P/awe
     apiVersion: v2
@@ -53639,4 +53675,4 @@ entries:
     urls:
     - ../registry-connector-0.0.0-develop.9.tgz
     version: 0.0.0-develop.9
-generated: "2026-12-11T09:35:57.29914282Z"
+generated: "2026-12-13T00:49:18.025896876Z"
