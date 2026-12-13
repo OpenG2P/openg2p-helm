@@ -37198,6 +37198,38 @@ entries:
   - annotations:
       catalog.cattle.io/display-name: OpenG2P Inji Certify
       openg2p.org/add-to-rancher: ""
+      org.opencontainers.image.revision: 8b7b65438bcd400963620796ea8d1b4a20ba7a95
+      org.opencontainers.image.source: https://github.com/OpenG2P/verifiable-credentials
+    apiVersion: v2
+    appVersion: 0.0.0-develop.19
+    created: "2026-12-13T12:28:26.486190773Z"
+    dependencies:
+    - name: common
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 2.30.0
+    - condition: postgres-init.enabled
+      name: postgres-init
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 1.2.0
+    description: A Helm chart for MOSIP Inji Certify (OpenG2P VC issuer)
+    digest: 7ef265f702790aebe4e3446544c551a8fa70315be3f23e8fbb8419969cf5b748
+    icon: https://openg2p.github.io/openg2p-helm/openg2p-logo.png
+    keywords:
+    - openg2p
+    - inji
+    - certify
+    - verifiable-credentials
+    maintainers:
+    - email: info@openg2p.org
+      name: OpenG2P
+    name: openg2p-inji-certify
+    type: application
+    urls:
+    - ../openg2p-inji-certify-0.0.0-develop.19.tgz
+    version: 0.0.0-develop.19
+  - annotations:
+      catalog.cattle.io/display-name: OpenG2P Inji Certify
+      openg2p.org/add-to-rancher: ""
       org.opencontainers.image.revision: c8ae743df9fa0b97063ebce1afd03cb8be3512bc
       org.opencontainers.image.source: https://github.com/OpenG2P/verifiable-credentials
     apiVersion: v2
@@ -55061,4 +55093,4 @@ entries:
     urls:
     - ../registry-connector-0.0.0-develop.9.tgz
     version: 0.0.0-develop.9
-generated: "2026-12-13T12:27:36.42308003Z"
+generated: "2026-12-13T12:28:26.484280452Z"
