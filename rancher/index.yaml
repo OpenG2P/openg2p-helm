@@ -53638,6 +53638,35 @@ entries:
   - annotations:
       catalog.cattle.io/display-name: OpenG2P Registry Connector
       openg2p.org/add-to-rancher: ""
+      org.opencontainers.image.revision: 38332e8e5320d4651e511a123997018157d194be
+      org.opencontainers.image.source: https://github.com/OpenG2P/registry-connector
+    apiVersion: v2
+    appVersion: 1.1.0
+    created: "2026-12-13T01:31:05.715382844Z"
+    dependencies:
+    - condition: postgres-init.enabled
+      name: postgres-init
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 1.2.0
+    description: Helm chart for OpenG2P Registry Connector (API, worker, beat)
+    digest: f0429a3287f9670763ab021d65f42258f5c929922e42b1bebcc6618d05b70dc9
+    icon: https://openg2p.github.io/openg2p-helm/openg2p-logo.png
+    keywords:
+    - openg2p
+    - registry-connector
+    - connector
+    - ingestion
+    maintainers:
+    - email: info@openg2p.org
+      name: OpenG2P
+    name: registry-connector
+    type: application
+    urls:
+    - ../registry-connector-1.1.0.tgz
+    version: 1.1.0
+  - annotations:
+      catalog.cattle.io/display-name: OpenG2P Registry Connector
+      openg2p.org/add-to-rancher: ""
       org.opencontainers.image.revision: 0ec945fe701550fcf2008975a051d886e8cded6d
       org.opencontainers.image.source: https://github.com/OpenG2P/registry-connector
     apiVersion: v2
@@ -53838,4 +53867,4 @@ entries:
     urls:
     - ../registry-connector-0.0.0-develop.9.tgz
     version: 0.0.0-develop.9
-generated: "2026-12-13T01:28:54.03312499Z"
+generated: "2026-12-13T01:31:05.714393572Z"
