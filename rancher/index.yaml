@@ -4497,6 +4497,38 @@ entries:
   - annotations:
       catalog.cattle.io/display-name: OpenG2P Audit Manager
       openg2p.org/add-to-rancher: ""
+      org.opencontainers.image.revision: 21106840eb0f60ed7e9abb6c2eac30bcf8965172
+      org.opencontainers.image.source: https://github.com/OpenG2P/audit-manager
+    apiVersion: v2
+    appVersion: 1.3.1
+    created: "2026-12-13T12:31:25.340482104Z"
+    dependencies:
+    - name: common
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 2.30.0
+    - condition: postgres-init.enabled
+      name: postgres-init
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 1.2.0
+    description: A Helm chart for OpenG2P Audit Manager Service
+    digest: 11d16e4d6eed59378570189534914cda43cdcdaca47f915d42ea6ea210c415ea
+    icon: https://openg2p.github.io/openg2p-helm/openg2p-logo.png
+    keywords:
+    - openg2p
+    - audit-manager
+    - audit
+    - cloudevents
+    maintainers:
+    - email: info@openg2p.org
+      name: OpenG2P
+    name: openg2p-audit-manager
+    type: application
+    urls:
+    - ../openg2p-audit-manager-1.3.1.tgz
+    version: 1.3.1
+  - annotations:
+      catalog.cattle.io/display-name: OpenG2P Audit Manager
+      openg2p.org/add-to-rancher: ""
       org.opencontainers.image.revision: 613e2be95418f2de97aa5ec4efe1ee5eb735587b
       org.opencontainers.image.source: https://github.com/OpenG2P/audit-manager
     apiVersion: v2
@@ -55121,4 +55153,4 @@ entries:
     urls:
     - ../registry-connector-0.0.0-develop.9.tgz
     version: 0.0.0-develop.9
-generated: "2026-12-13T12:29:21.078984131Z"
+generated: "2026-12-13T12:31:25.338756667Z"
