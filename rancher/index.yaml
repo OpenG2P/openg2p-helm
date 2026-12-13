@@ -2311,6 +2311,46 @@ entries:
       catalog.cattle.io/display-name: OpenG2P Agents Registry
       catalog.cattle.io/kube-version: '>=1.23.0-0'
       openg2p.org/add-to-rancher: ""
+      org.opencontainers.image.revision: f52a134a23f8b6c25c8dd37b8cfdeb8cf58df243
+      org.opencontainers.image.source: https://github.com/OpenG2P/agents-registry
+    apiVersion: v2
+    appVersion: 1.0.1
+    created: "2026-12-13T13:01:41.725585722Z"
+    dependencies:
+    - alias: registry
+      name: openg2p-registry
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 1.3.1
+    description: 'OpenG2P Agents Registry — a reference registry of the agents who
+      serve farmers (extension agents, development agents, animal health workers):
+      their employment, assignments, specializations, qualifications and trainings.  A
+      thin package over the shared openg2p-registry chart: this chart owns no templates,
+      only a values overlay (variant identity, hostname, the agents images, the Agent
+      ID pool, seed toggles). Every deployment, service, gateway, keycloak/iam wiring
+      and the db-seed machinery come from the openg2p-registry subchart. '
+    digest: bdbb45c31a1a3507a2485f1683cc7290d4ab7b1941100cd579abba2e5a9233fa
+    home: https://openg2p.org
+    icon: https://openg2p.github.io/openg2p-helm/openg2p-logo.png
+    keywords:
+    - openg2p
+    - registry
+    - agents-registry
+    - activity-register
+    maintainers:
+    - email: info@openg2p.org
+      name: OpenG2P
+    name: openg2p-agents-registry
+    sources:
+    - https://github.com/OpenG2P/agents-registry
+    type: application
+    urls:
+    - ../openg2p-agents-registry-1.0.1.tgz
+    version: 1.0.1
+  - annotations:
+      catalog.cattle.io/certified: partner
+      catalog.cattle.io/display-name: OpenG2P Agents Registry
+      catalog.cattle.io/kube-version: '>=1.23.0-0'
+      openg2p.org/add-to-rancher: ""
       org.opencontainers.image.revision: a029223cd576d58841f1484bd026f9dea2ce1d15
       org.opencontainers.image.source: https://github.com/OpenG2P/agents-registry
     apiVersion: v2
@@ -55774,4 +55814,4 @@ entries:
     urls:
     - ../registry-connector-0.0.0-develop.9.tgz
     version: 0.0.0-develop.9
-generated: "2026-12-13T12:59:37.907180996Z"
+generated: "2026-12-13T13:01:41.70952718Z"
