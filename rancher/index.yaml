@@ -3608,6 +3608,35 @@ entries:
   - annotations:
       catalog.cattle.io/display-name: Agri Stack Composite
       openg2p.org/add-to-rancher: ""
+      org.opencontainers.image.revision: 6a091916bfe779acf6869a86e91f706c16a3e4df
+      org.opencontainers.image.source: https://github.com/OpenG2P/open-agri-stack
+    apiVersion: v2
+    appVersion: 0.0.0-develop.95
+    created: "2026-12-17T09:51:37.451502134Z"
+    dependencies:
+    - name: common
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 2.30.0
+    description: Agri Stack use-case composite — serves configured use cases by querying
+      several registries over DCI with the partner's consent.
+    digest: ef0c8f321bf7c69dfc4d8a0e5feea11046e8b37f80bca830172e60b3aaa63216
+    icon: https://openg2p.github.io/openg2p-helm/openg2p-logo.png
+    keywords:
+    - openg2p
+    - agri-stack
+    - composite
+    - dci
+    maintainers:
+    - email: info@openg2p.org
+      name: OpenG2P
+    name: openg2p-agri-composite
+    type: application
+    urls:
+    - ../openg2p-agri-composite-0.0.0-develop.95.tgz
+    version: 0.0.0-develop.95
+  - annotations:
+      catalog.cattle.io/display-name: Agri Stack Composite
+      openg2p.org/add-to-rancher: ""
       org.opencontainers.image.revision: 47da210ded9c3cd1a014e30ef593943893774b4d
       org.opencontainers.image.source: https://github.com/OpenG2P/agri-stack
     apiVersion: v2
@@ -56873,4 +56902,4 @@ entries:
     urls:
     - ../registry-connector-0.0.0-develop.9.tgz
     version: 0.0.0-develop.9
-generated: "2026-12-17T01:28:46.277658305Z"
+generated: "2026-12-17T09:51:37.448879632Z"
