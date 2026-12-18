@@ -38105,6 +38105,36 @@ entries:
       org.opencontainers.image.revision: 84f8ea8f8e2b54208a87dde7594b576e541133e4
       org.opencontainers.image.source: https://github.com/OpenG2P/id-generator
     apiVersion: v2
+    appVersion: 1.1.3
+    created: "2026-12-18T11:18:58.450231302Z"
+    dependencies:
+    - name: common
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 2.30.0
+    - condition: postgres-init.enabled
+      name: postgres-init
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 0.0.0-develop
+    description: A Helm chart for OpenG2P ID Generator Service
+    digest: d3c3ca90e05d93033f7cb4ada1f34ac05abb8f0292342139b7b73b2c9fd6737f
+    icon: https://openg2p.github.io/openg2p-helm/openg2p-logo.png
+    keywords:
+    - openg2p
+    - id-generator
+    maintainers:
+    - email: info@openg2p.org
+      name: OpenG2P
+    name: openg2p-id-generator
+    type: application
+    urls:
+    - ../openg2p-id-generator-1.1.3.tgz
+    version: 1.1.3
+  - annotations:
+      catalog.cattle.io/display-name: OpenG2P ID Generator
+      openg2p.org/add-to-rancher: ""
+      org.opencontainers.image.revision: 84f8ea8f8e2b54208a87dde7594b576e541133e4
+      org.opencontainers.image.source: https://github.com/OpenG2P/id-generator
+    apiVersion: v2
     appVersion: 1.1.3-rc.52
     created: "2026-12-18T10:43:34.466335673Z"
     dependencies:
@@ -57222,4 +57252,4 @@ entries:
     urls:
     - ../registry-connector-0.0.0-develop.9.tgz
     version: 0.0.0-develop.9
-generated: "2026-12-18T11:18:12.399179846Z"
+generated: "2026-12-18T11:18:58.448029079Z"
