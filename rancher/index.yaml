@@ -42826,6 +42826,39 @@ entries:
   - annotations:
       catalog.cattle.io/display-name: OpenG2P MCP Server
       openg2p.org/add-to-rancher: ""
+      org.opencontainers.image.revision: 3a24246e989c6359f049cb3de62bcde8e2623e6b
+      org.opencontainers.image.source: https://github.com/OpenG2P/g2p-wiki
+    apiVersion: v2
+    appVersion: 0.0.0-develop.72
+    created: "2026-12-27T01:16:58.908240138Z"
+    dependencies:
+    - name: common
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 2.30.0
+    - condition: keycloak-init.enabled
+      name: keycloak-init
+      repository: https://openg2p.github.io/openg2p-helm
+      version: 1.3.0
+    description: A Helm chart for the OpenG2P MCP Server - the OpenG2P wiki for partners'
+      AI tools
+    digest: 3ae0ae7d50c775d9ef30e00064f8b0bc3188c72b328449e7cf685864c2bf4482
+    icon: https://openg2p.github.io/openg2p-helm/openg2p-logo.png
+    keywords:
+    - openg2p
+    - mcp
+    - ai
+    - wiki
+    maintainers:
+    - email: info@openg2p.org
+      name: OpenG2P
+    name: openg2p-mcp-server
+    type: application
+    urls:
+    - ../openg2p-mcp-server-0.0.0-develop.72.tgz
+    version: 0.0.0-develop.72
+  - annotations:
+      catalog.cattle.io/display-name: OpenG2P MCP Server
+      openg2p.org/add-to-rancher: ""
       org.opencontainers.image.revision: 014ff70a3eeae422b649faf72ab37c20fffa5ca1
       org.opencontainers.image.source: https://github.com/OpenG2P/g2p-wiki
     apiVersion: v2
@@ -58273,4 +58306,4 @@ entries:
     urls:
     - ../registry-connector-0.0.0-develop.9.tgz
     version: 0.0.0-develop.9
-generated: "2026-12-26T07:35:11.686910969Z"
+generated: "2026-12-27T01:16:58.905225121Z"
